@@ -34,7 +34,10 @@
    (NFKC, case-insensitive) substring match on each card's data-search text;
    every word must match. A bare paper ID ("20" or "#20") matches only that
    paper, not #120 or #200. State lives in the URL (?q=…&award=…) so a search
-   can be linked, and Back/Forward restore it. Without JavaScript the
+   can be linked, and Back/Forward restore it. A page can name the filter
+   parameter with data-param (the presentation and attendance indexes use
+   ?session=io, the appreciation index ?group=sponsors); the old ?award= is
+   still read there. Without JavaScript the
    controls stay hidden and the page shows every certificate. */
 (() => {
   const root = document.querySelector('[data-cert-search]');
@@ -47,12 +50,13 @@
   const groups = [...document.querySelectorAll('.cert-award')];
   const cards = [...document.querySelectorAll('.cert-card')];
   const awards = new Set(chips.map(c => c.dataset.award).filter(Boolean));
+  const param = root.dataset.param || 'award';
   const norm = s => String(s).normalize('NFKC').toLocaleLowerCase().trim();
   const texts = new Map(cards.map(c => [c, norm(c.dataset.search || c.textContent)]));
 
   const readUrl = () => {
     const params = new URLSearchParams(location.search);
-    const award = params.get('award') || '';
+    const award = params.get(param) || params.get('award') || '';
     return { q: params.get('q') || '', award: awards.has(award) ? award : '' };
   };
   let state = readUrl();
@@ -60,7 +64,9 @@
   const writeUrl = () => {
     const params = new URLSearchParams(location.search);
     state.q ? params.set('q', state.q) : params.delete('q');
-    state.award ? params.set('award', state.award) : params.delete('award');
+    params.delete('award');
+    if (state.award) params.set(param, state.award);
+    else params.delete(param);
     const query = params.toString();
     const url = `${location.pathname}${query ? `?${query}` : ''}${location.hash}`;
     if (url !== `${location.pathname}${location.search}${location.hash}`) history.pushState(null, '', url);
@@ -68,7 +74,7 @@
 
   const matches = (card, q) => {
     const id = q.match(/^#?(\d{1,4})$/);
-    if (id) return card.dataset.paper === String(Number(id[1]));
+    if (id && card.dataset.paper) return card.dataset.paper === String(Number(id[1]));
     const text = texts.get(card);
     return q.split(/\s+/).every(word => text.includes(word));
   };
