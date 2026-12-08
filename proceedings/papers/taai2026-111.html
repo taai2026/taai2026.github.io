@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance-Based Evaluation of XAI Feature Rankings · TAAI 2026 Proceedings</title>
+<meta name="description" content="Explainable artificial intelligence (XAI) methods are increasingly used to derive feature-importance rankings, yet a feature that explains a trained model well is not necessarily the most useful one once the model is retrained on a reduced input set. This study evaluates XAI rankings from a performa">
+<link rel="canonical" href="https://taai2026.github.io/proceedings/papers/taai2026-111.html">
+<link rel="icon" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="../assets/proceedings.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TAAI 2026">
+<meta property="og:title" content="Performance-Based Evaluation of XAI Feature Rankings · TAAI 2026 Proceedings"><meta property="og:description" content="Explainable artificial intelligence (XAI) methods are increasingly used to derive feature-importance rankings, yet a feature that explains a trained model well is not necessarily the most useful one once the model is retrained on a reduced input set. This study evaluates XAI rankings from a performa"><meta property="og:url" content="https://taai2026.github.io/proceedings/papers/taai2026-111.html">
+<meta name="citation_title" content="Performance-Based Evaluation of XAI Feature Rankings">
+<meta name="citation_author" content="Kuo-Wei Chen">
+<meta name="citation_author_institution" content="Chang Gung University, Taiwan">
+<meta name="citation_author" content="Chih-Wei Hsu">
+<meta name="citation_author_institution" content="Chang Gung University, Taiwan">
+<meta name="citation_author" content="Ying-Jia Lin">
+<meta name="citation_author_institution" content="Chang Gung University, Taiwan">
+<meta name="citation_conference_title" content="The 31st International Conference on Technologies and Applications of Artificial Intelligence (TAAI 2026)">
+<meta name="citation_inbook_title" content="Technologies and Applications of Artificial Intelligence: 31st International Conference, TAAI 2026, New Taipei City, Taiwan, November 20–21, 2026, Proceedings">
+<meta name="citation_series_title" content="Communications in Computer and Information Science">
+<meta name="citation_volume" content="3317">
+<meta name="citation_publication_date" content="2026/11/20">
+<meta name="citation_firstpage" content="734">
+<meta name="citation_lastpage" content="748">
+<meta name="citation_publisher" content="Springer">
+<meta name="citation_abstract_html_url" content="https://taai2026.github.io/proceedings/papers/taai2026-111.html">
+<meta name="citation_keywords" content="Explainable Artificial Intelligence">
+<meta name="citation_keywords" content="Feature Selection">
+<meta name="citation_keywords" content="Feature Ranking">
+<meta name="citation_keywords" content="XGBoost">
+<meta name="citation_keywords" content="LightGBM">
+<meta name="citation_pdf_url" content="https://taai2026.github.io/proceedings/pdf/taai2026-111.pdf">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Performance-Based Evaluation of XAI Feature Rankings", "name": "Performance-Based Evaluation of XAI Feature Rankings", "url": "https://taai2026.github.io/proceedings/papers/taai2026-111.html", "author": [{"@type": "Person", "name": "Kuo-Wei Chen", "affiliation": {"@type": "Organization", "name": "Chang Gung University, Taiwan"}}, {"@type": "Person", "name": "Chih-Wei Hsu", "affiliation": {"@type": "Organization", "name": "Chang Gung University, Taiwan"}}, {"@type": "Person", "name": "Ying-Jia Lin", "affiliation": {"@type": "Organization", "name": "Chang Gung University, Taiwan"}}], "abstract": "Explainable artificial intelligence (XAI) methods are increasingly used to derive feature-importance rankings, yet a feature that explains a trained model well is not necessarily the most useful one once the model is retrained on a reduced input set. This study evaluates XAI rankings from a performance-based feature-selection perspective. Six methods---SHAP, LIME, PDP, ALE, permutation importance (PI), and tree-based feature importance (FI)---are compared on WDBC, WPBC, and Spambase with XGBoost and LightGBM: within each cross-validation fold, rankings are generated from the training partition only, top-$k$ subsets are retrained with five seeds, and AUC is measured on the held-out fold. MIP reranking, rank aggregation, and the ANOVA and mutual information (MI) filters serve as comparisons. Across the 24 settings (three datasets, two models, and four top-$k$ values for each dataset), no XAI method is universally best: FI and PI are most often the strongest ranking, but each leads in fewer than a third of the settings. The choice of method matters mainly when very few features are kept, except on the small WPBC dataset. At larger top-$k$ the six rankings yield similar AUC and, with one exception, exceed the filter baselines; at the smallest top-$k$, ANOVA and MI are comparable to at least half of them. MIP yields no consistent gain, and simple rank aggregation is comparable to the best single ranking on two of the three datasets. These results support evaluating explanation-derived rankings through downstream retraining rather than treating explanation importance as a proxy for feature-selection quality.", "keywords": "Explainable Artificial Intelligence, Feature Selection, Feature Ranking, XGBoost, LightGBM", "inLanguage": "en", "pageStart": 734, "pageEnd": 748, "datePublished": "2026-11-20", "creativeWorkStatus": "Accepted Manuscript", "version": "Pre-publication web edition 1.0", "isPartOf": {"@type": "Book", "name": "Technologies and Applications of Artificial Intelligence: 31st International Conference, TAAI 2026, New Taipei City, Taiwan, November 20–21, 2026, Proceedings", "bookEdition": "Communications in Computer and Information Science, vol. 3317", "editor": [{"@type": "Person", "name": "Wei-Lun Chang"}, {"@type": "Person", "name": "Hen-Hsen Huang"}, {"@type": "Person", "name": "Chi-Chun Lee"}, {"@type": "Person", "name": "Lieu-Hen Chen"}, {"@type": "Person", "name": "Chuan-Ju Wang"}, {"@type": "Person", "name": "Chung-Chi Chen"}]}, "encoding": {"@type": "MediaObject", "contentUrl": "https://taai2026.github.io/proceedings/pdf/taai2026-111.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html"><img src="../assets/logo.png" alt="" width="40" height="40"><span>TAAI 2026<small>November 20–21, 2026 · New Taipei City, Taiwan</small></span></a>
+  <nav aria-label="Proceedings"><a href="../index.html">Proceedings</a><a href="../index.html#toc">Table of contents</a><a href="../taai2026-ccis3317.bib">BibTeX</a><a href="../../program.html">Program</a></nav>
+  <a class="pub-mark" href="https://link.springer.com/series/7899" rel="noopener" title="Communications in Computer and Information Science on SpringerLink"><span>To appear in<br>Springer CCIS</span><img src="../assets/springer-nature-logo.svg" alt="Springer Nature" width="155" height="15"></a>
+</div></header>
+<div class="verbar"><div class="wrap"><span class="vb-tag">Accepted Manuscripts</span><span>Pre-publication web edition 1.0 (8 December 2026). Not the Version of Record.</span><span>Version of Record: Springer <a href="https://link.springer.com/series/7899" rel="noopener">CCIS</a> vol. 3317, to appear.</span></div></div>
+<main id="main">
+<section class="masthead"><div class="wrap">
+<p class="crumbs"><a href="../index.html">Proceedings</a><span>›</span><a href="../index.html">Technologies and Applications of Artificial Intelligence</a><span>›</span>Conference paper</p>
+<div class="mh-paper"><div>
+<h1>Performance-Based Evaluation of XAI Feature Rankings</h1>
+<p class="mh-meta"><span>Conference paper</span><span>Short paper</span><span>Accepted Manuscript</span><span>Not the Version of Record</span></p>
+<p class="mh-meta"><span>pp 734–748</span><span><a href="#cite" style="color:inherit">Cite this conference paper</a></span></p>
+</div>
+<div class="mh-side"><div class="cover lg" aria-hidden="true"><div class="c-top">Wei-Lun Chang<br>Hen-Hsen Huang<br>Chi-Chun Lee<br>Lieu-Hen Chen<br>Chuan-Ju Wang<br>Chung-Chi Chen (Eds.)</div><div class="c-series"><span>Communications in Computer and Information Science</span><span>3317</span></div><div class="c-body"><div class="c-title">Technologies and Applications of Artificial Intelligence</div><div class="c-sub">31st International Conference, TAAI 2026<br>New Taipei City, Taiwan<br>November 20–21, 2026<br>Proceedings</div><div class="c-foot"><span>Pre-publication<br>web edition</span><img src="../assets/logo.png" alt=""></div></div></div><div><a class="book-link" href="../index.html">Technologies and Applications of Artificial Intelligence</a>(TAAI 2026)</div></div></div>
+</div></section>
+<div class="wrap layout">
+<div class="main-col">
+<div class="ov">
+<p class="authors-line">Kuo-Wei Chen, Chih-Wei Hsu, Ying-Jia Lin</p>
+<div class="row"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5h4.5a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 0-1.5-1.5H2zM14 2.5H9.5A1.5 1.5 0 0 0 8 4v10a1.5 1.5 0 0 1 1.5-1.5H14z" fill="none" stroke="#222" stroke-width="1.2"/></svg><div><b>Part of the book series:</b> <a href="https://link.springer.com/series/7899" rel="noopener">Communications in Computer and Information Science</a> (CCIS, volume 3317)</div></div><div class="row"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="9" rx="1" fill="none" stroke="#222" stroke-width="1.2"/><path d="M5 14.5h6M8 11.5v3" stroke="#222" stroke-width="1.2"/></svg><div><b>Included in the following conference series:</b><br><a href="https://link.springer.com/conference/taai" rel="noopener">TAAI: International Conference on Technologies and Applications of Artificial Intelligence</a><p style="margin:.6rem 0 0">Conference proceedings info: TAAI 2026.</p></div></div>
+</div>
+<div class="am"><p><b>Version:</b> Accepted Manuscript. This is an Accepted Manuscript version of the following work: Kuo-Wei Chen, Chih-Wei Hsu, Ying-Jia Lin, “Performance-Based Evaluation of XAI Feature Rankings”, in <em>Technologies and Applications of Artificial Intelligence</em> (TAAI 2026), Communications in Computer and Information Science, vol. 3317, Springer, to appear. This version of the manuscript has been accepted for publication, after final editorial and peer review is complete, but is not the Version of Record and does not reflect post-acceptance improvements (such as copyediting or typesetting), or any corrections. The final authenticated version will be available on <a href="https://link.springer.com/series/7899" rel="noopener">SpringerLink</a> once published; its DOI will be added here. Use of this Accepted Manuscript version is subject to the publisher’s <a href="https://www.springernature.com/gp/open-research/policies/accepted-manuscript-terms" rel="noopener">Accepted Manuscript terms of use</a>.</p></div>
+<section id="abstract"><h2>Abstract</h2><div class="abstract"><p>Explainable artificial intelligence (XAI) methods are increasingly used to derive feature-importance rankings, yet a feature that explains a trained model well is not necessarily the most useful one once the model is retrained on a reduced input set. This study evaluates XAI rankings from a performance-based feature-selection perspective. Six methods---SHAP, LIME, PDP, ALE, permutation importance (PI), and tree-based feature importance (FI)---are compared on WDBC, WPBC, and Spambase with XGBoost and LightGBM: within each cross-validation fold, rankings are generated from the training partition only, top-$k$ subsets are retrained with five seeds, and AUC is measured on the held-out fold. MIP reranking, rank aggregation, and the ANOVA and mutual information (MI) filters serve as comparisons. Across the 24 settings (three datasets, two models, and four top-$k$ values for each dataset), no XAI method is universally best: FI and PI are most often the strongest ranking, but each leads in fewer than a third of the settings. The choice of method matters mainly when very few features are kept, except on the small WPBC dataset. At larger top-$k$ the six rankings yield similar AUC and, with one exception, exceed the filter baselines; at the smallest top-$k$, ANOVA and MI are comparable to at least half of them. MIP yields no consistent gain, and simple rank aggregation is comparable to the best single ranking on two of the three datasets. These results support evaluating explanation-derived rankings through downstream retraining rather than treating explanation importance as a proxy for feature-selection quality.</p></div><h3 class="sub">Keywords</h3><ul class="kw"><li>Explainable Artificial Intelligence</li><li>Feature Selection</li><li>Feature Ranking</li><li>XGBoost</li><li>LightGBM</li></ul></section>
+<section id="authors"><h2>Author information</h2><h3 class="sub">Authors and Affiliations</h3><ul class="eds"><li><span class="aff">Chang Gung University, Taiwan</span><span class="nm">Kuo-Wei Chen, Chih-Wei Hsu, Ying-Jia Lin</span></li></ul></section>
+<section id="editors"><h2>Editor information</h2><h3 class="sub">Editors and Affiliations</h3>
+<ul class="eds"><li><span class="aff">National Taipei University, Taiwan</span><span class="nm">Wei-Lun Chang</span></li><li><span class="aff">Academia Sinica, Taiwan</span><span class="nm">Hen-Hsen Huang</span></li><li><span class="aff">National Tsing Hua University, Taiwan</span><span class="nm">Chi-Chun Lee</span></li><li><span class="aff">National Chi Nan University, Taiwan</span><span class="nm">Lieu-Hen Chen</span></li><li><span class="aff">Academia Sinica, Taiwan</span><span class="nm">Chuan-Ju Wang</span></li><li><span class="aff">National Institute of Informatics, Japan</span><span class="nm">Chung-Chi Chen</span></li></ul></section>
+<section id="about"><h2>About this paper</h2>
+<h3 class="sub" id="cite">Cite this paper</h3>
+<p class="cite">Kuo-Wei Chen, Chih-Wei Hsu, Ying-Jia Lin. Performance-Based Evaluation of XAI Feature Rankings. In: Wei-Lun Chang, Hen-Hsen Huang, Chi-Chun Lee, Lieu-Hen Chen, Chuan-Ju Wang, Chung-Chi Chen (eds) <em>Technologies and Applications of Artificial Intelligence</em>. TAAI 2026. Communications in Computer and Information Science, vol 3317. Springer (to appear).</p>
+<button class="btn ghost hidden" type="button" data-copy="bib-111">Copy BibTeX</button>
+<pre class="bib" id="bib-111">@inproceedings{taai2026-111,
+  author    = {Kuo-Wei Chen and Chih-Wei Hsu and Ying-Jia Lin},
+  title     = {{Performance-Based Evaluation of XAI Feature Rankings}},
+  booktitle = {Technologies and Applications of Artificial Intelligence: 31st International Conference, TAAI 2026, New Taipei City, Taiwan, November 20--21, 2026, Proceedings},
+  editor    = {Wei-Lun Chang and Hen-Hsen Huang and Chi-Chun Lee and Lieu-Hen Chen and Chuan-Ju Wang and Chung-Chi Chen},
+  series    = {Communications in Computer and Information Science},
+  volume    = {3317},
+  publisher = {Springer},
+  year      = {2026},
+  note      = {To appear},
+  url       = {https://taai2026.github.io/proceedings/papers/taai2026-111.html}
+}</pre>
+<dl class="biblio" style="margin-top:1.4rem">
+<div><dt>Conference paper</dt><dd>Short paper · Poster presentation</dd></div>
+<div><dt>Section</dt><dd><a href="../index.html#sec-ai-for-health">AI for Health</a></dd></div>
+<div><dt>Pages</dt><dd>734–748 (15 pages; provisional)</dd></div>
+<div><dt>Book title</dt><dd>Technologies and Applications of Artificial Intelligence</dd></div>
+<div><dt>Series title</dt><dd><a href="https://link.springer.com/series/7899" rel="noopener">Communications in Computer and Information Science</a></dd></div>
+<div><dt>Volume</dt><dd>3317</dd></div>
+<div><dt>Publisher</dt><dd>Springer (to appear)</dd></div>
+<div><dt>Version</dt><dd>Accepted Manuscript · web edition 1.0 (8 December 2026)</dd></div>
+<div><dt>Paper ID</dt><dd>TAAI 2026 #111</dd></div>
+<div><dt>Presented</dt><dd>PS1, TAAI 2026</dd></div>
+</dl></section>
+<nav class="pager" aria-label="Previous and next paper">
+<a href="taai2026-203.html">← When Case-Disjoint Evaluation Is Not Subject-Disjoint in EEG Seizure Forecasting</a>
+<a href="taai2026-88.html">SAFE-T: A Safe Agentic Framework for Evidence-Grounded Malware Triage →</a>
+</nav>
+</div>
+<aside class="side">
+<div class="access"><h2>Access this paper</h2><div class="in"><a class="btn block" href="../pdf/taai2026-111.pdf">Download Accepted Manuscript (PDF, 396 KB)</a>
+<a class="btn ghost block" href="#cite">Cite this paper</a></div><div class="pubbox"><a href="https://link.springer.com/series/7899" rel="noopener"><img class="series" src="../assets/ccis-series-cover.jpg" alt="Communications in Computer and Information Science series cover" width="50" height="77"></a><div class="p-txt"><a href="https://link.springer.com/series/7899" rel="noopener">Communications in Computer and Information Science</a>, volume 3317<br>Springer · to appear<br><a href="https://link.springer.com/series/7899/books" rel="noopener">All CCIS volumes</a><a href="https://link.springer.com/" rel="noopener"><img class="sn" src="../assets/springer-nature-logo.svg" alt="Springer Nature Link" width="125" height="12"></a></div></div></div>
+<nav class="sections" aria-label="Sections"><h2>Sections</h2><ol><li><a href="#abstract">Abstract</a></li><li><a href="#authors">Author information</a></li><li><a href="#editors">Editor information</a></li><li><a href="#about">About this paper</a></li></ol></nav>
+</aside>
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+<p class="f-links"><a href="https://link.springer.com/series/7899" rel="noopener">CCIS on SpringerLink</a><a href="https://link.springer.com/series/7899/books" rel="noopener">CCIS volumes</a><a href="https://link.springer.com/conference/taai" rel="noopener">Earlier TAAI proceedings (Springer)</a><a href="https://link.springer.com/" rel="noopener">Springer Nature Link</a></p>
+<p>The 31st International Conference on Technologies and Applications of Artificial Intelligence (TAAI 2026) · Organized by the Taiwanese Association for Artificial Intelligence (TAAI) and National Taipei University (NTPU).</p>
+<p>Papers © their authors. The papers will be published by Springer in Communications in Computer and Information Science, vol. 3317; after publication, the version of record is the Springer edition. Page numbers on this site are provisional.</p>
+<p>Springer, Springer Nature and the CCIS series cover are trademarks or material of Springer Nature, used here only to identify the publisher of the volume. Web edition generated 2026-12-08.</p>
+</div></footer>
+<script src="../assets/proceedings.js" defer></script>
+</body>
+</html>
